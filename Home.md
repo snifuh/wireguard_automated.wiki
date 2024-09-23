@@ -5,7 +5,7 @@ This batch script will automate your wireguard VPN!
 
 Installation Steps:
 
-There are 2 scripts in the folder, a setup script and the vpn script.
+There are 3 scripts in the folder, a setup script, a vpn script and a disable script.
 
 1st step: Set up wireguard VPN on your host machine, in my case its a raspberry pi 4, then if its done, copy the config file from your host machine to the machine you want to use the vpn on. Make sure to put this config file in the wireguard_automated folder
 
@@ -20,5 +20,6 @@ Once the VPN script starts, it will start to ping the local IP variable, if the 
 If the host is up, the script will attempt to use the config file in the folder to connect to the host via the wireguard GUI, it wont open the GUI but it will connect, to deactivate it you can just open the wireguard GUI and deactivate it
 
 NOTE: MAKE SURE TO CHANGE THE LOCAL IP IN THE VPN SCRIPT TO YOUR HOSTS LOCAL IP, YOU CAN FIND THE LOCAL IP OF YOUR HOST BY LOGGING INTO THE ROUTER AND CHECKING ALL THE CONNECTED DEVICES
+NOTE 2: RUN THE DISABLE.BAT SCRIPT TO PREVENT THE SCRIPT FROM RUNNING ON BOOT
 
 The idea for this tool was mine, the script was written by chatgpt
