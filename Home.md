@@ -9,11 +9,12 @@ There are 3 scripts in the folder, a setup script, a vpn script and a disable sc
 
 1st step: Set up wireguard VPN on your host machine, in my case its a raspberry pi 4, then if its done, copy the config file from your host machine to the machine you want to use the vpn on. Make sure to put this config file in the wireguard_automated folder
 
-Note: I had the wireguard_automated folder installed in the Documents folder, im not sure if it works in other folders.
-
 2nd step: Download wireguard from the official site linked above
+
 3rd step: Download the wireguard automated rar file, make sure to unzip it in the documents folder to avoid problems
+
 4th step: Run the setup script, this script will add wireguard to the system variables, and it will create a new task in task scheduler that will run the VPN script on boot with admin privilages
+
 5th step: Either run the VPN script manually from the folder, or reboot your computer, the script will start automatically when you log in
 
 Once the VPN script starts, it will start to ping the local IP variable, if the host does not respond (in my case, if the PI is unplugged) the script will say so and it will exit and it wont run again until the next boot
