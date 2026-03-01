@@ -1,7 +1,7 @@
 Welcome to the wireguard_automated wiki!
 CHECK OUT AND DOWNLOAD WIREGUARD HERE: https://www.wireguard.com/
 
-This batch script will automate your wireguard VPN!
+This batch script was made so you dont have to manually start each profile each time you boot up your pc, this script will automatically do it for you!
 
 Installation Steps:
 
