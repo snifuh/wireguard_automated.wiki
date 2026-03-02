@@ -24,3 +24,5 @@ NOTE: MAKE SURE TO CHANGE THE LOCAL IP IN THE VPN SCRIPT TO YOUR HOSTS LOCAL IP,
 NOTE 2: RUN THE DISABLE.BAT SCRIPT TO PREVENT THE SCRIPT FROM RUNNING ON BOOT
 
 The idea for this tool was mine, the script was written by chatgpt
+
+NOTE: could contain bad code, gonna be testing it soon to fix the bugs!
